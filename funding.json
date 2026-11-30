@@ -61,7 +61,7 @@
       "description": "A multi-year project to make LaTeX produce accessible, tagged PDF (PDF/UA-2, PDF 2.0) automatically, without manual remediation, so that scientific documents are usable by people with disabilities. The core support is already part of LaTeX; current work extends it to widely used extension packages and document classes.",
       "webpageUrl": {
         "url": "https://latex3.github.io/tagging-project/",
-        "wellKnown": "https://latex3.github.io/.well-known/funding-manifest-urls"
+        "wellKnown": "https://latex3.github.io/tagging-project/.well-known/funding-manifest-urls"
       },
       "repositoryUrl": {
         "url": "https://github.com/latex3/tagging-project",
