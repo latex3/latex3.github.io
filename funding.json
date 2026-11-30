@@ -1,0 +1,211 @@
+{
+  "version": "v1.1.0",
+  "entity": {
+    "type": "group",
+    "role": "owner",
+    "name": "The LaTeX Project Team",
+    "email": "frank.mittelbach@latex-project.org",
+    "description": "The LaTeX Project Team is the volunteer group that has maintained and developed LaTeX since the early 1990s. LaTeX is the standard tool for writing and publishing in mathematics, physics, computer science and many other sciences, and is used by millions of authors, students, publishers and organisations worldwide. The team looks after the LaTeX2e kernel, the core packages and the L3 programming layer, and runs a multi-year project to make LaTeX produce accessible, tagged PDF automatically. Core team members live in Germany, the United Kingdom, Spain and the United States.",
+    "webpageUrl": {
+      "url": "https://www.latex-project.org"
+    }
+  },
+  "projects": [
+    {
+      "guid": "latex2e",
+      "name": "LaTeX2e",
+      "description": "The LaTeX2e format: the kernel and the core packages and classes that every LaTeX installation ships. It is distributed through CTAN, TeX Live and MiKTeX and is the base on which thousands of extension packages and nearly all journal and conference classes are built. Regular releases keep it stable, compatible with existing documents, and working with modern PDF standards.",
+      "webpageUrl": {
+        "url": "https://www.latex-project.org"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/latex3/latex2e",
+        "wellKnown": "https://github.com/latex3/latex2e/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:LPPL-1.3c"
+      ],
+      "tags": [
+        "publishing",
+        "science",
+        "scientific-computing",
+        "documentation",
+        "education",
+        "productivity"
+      ]
+    },
+    {
+      "guid": "latex3",
+      "name": "L3 programming layer (expl3)",
+	"description": "The L3 programming layer is the modern programming interface used inside the LaTeX kernel and by a growing number of packages. It provides core programming construct, data structures, key-value handling and template mechanisms that the accessibility and tagging work is built on.",
+      "webpageUrl": {
+        "url": "https://www.latex-project.org/latex3/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/latex3/latex3",
+        "wellKnown": "https://github.com/latex3/latex3/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:LPPL-1.3c"
+      ],
+      "tags": [
+        "programming",
+        "developer-tools",
+        "software-engineering",
+        "publishing"
+      ]
+    },
+    {
+      "guid": "tagging-project",
+      "name": "LaTeX Tagged PDF and Accessibility Project",
+      "description": "A multi-year project to make LaTeX produce accessible, tagged PDF (PDF/UA-2, PDF 2.0) automatically, without manual remediation, so that scientific documents are usable by people with disabilities. The core support is already part of LaTeX; current work extends it to widely used extension packages and document classes.",
+      "webpageUrl": {
+        "url": "https://latex3.github.io/tagging-project/",
+        "wellKnown": "https://latex3.github.io/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/latex3/tagging-project",
+        "wellKnown": "https://github.com/latex3/tagging-project/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:LPPL-1.3c"
+      ],
+      "tags": [
+        "publishing",
+        "science",
+        "education",
+        "documentation",
+        "developer-tools",
+        "software-engineering"
+      ]
+    },
+    {
+      "guid": "learnlatex",
+      "name": "learnlatex.org",
+      "description": "learnlatex.org is a free, multilingual introduction to LaTeX for new users, with lessons that can be edited and run directly in the browser. It is maintained by members of the LaTeX Project Team and volunteers, and is available in many languages.",
+      "webpageUrl": {
+        "url": "https://www.learnlatex.org",
+        "wellKnown": "https://www.learnlatex.org/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/learnlatex/learnlatex.github.io",
+        "wellKnown": "https://github.com/learnlatex/learnlatex.github.io/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:CC-BY-SA-4.0",
+        "spdx:CC0-1.0"
+      ],
+      "tags": [
+        "education",
+        "documentation",
+        "publishing",
+        "science"
+      ]
+    },
+    {
+      "guid": "latex-package-repositories",
+      "name": "LaTeX Package Repositories",
+      "description": "A collection of widely used LaTeX packages whose original authors could no longer maintain them. Members of the LaTeX Project Team took them over to fix bugs, keep them compatible with current LaTeX and the accessibility work, and keep them available on CTAN, so that existing documents continue to work.",
+      "webpageUrl": {
+        "url": "https://github.com/LaTeX-Package-Repositories",
+        "wellKnown": "https://github.com/LaTeX-Package-Repositories/about/blob/main/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/LaTeX-Package-Repositories",
+        "wellKnown": "https://github.com/LaTeX-Package-Repositories/about/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:LPPL-1.3c"
+      ],
+      "tags": [
+        "publishing",
+        "science",
+        "documentation",
+        "software-engineering"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "tug",
+        "type": "other",
+        "address": "https://tug.org/donate.html",
+        "description": "Donate through the TeX Users Group (TUG), a US 501(c)(3) nonprofit, and enter the amount in the 'LaTeX Project' field of the donation form. TUG holds these funds for LaTeX development on behalf of the LaTeX Project Team."
+      },
+      {
+        "guid": "invoice",
+        "type": "bank",
+        "description": "Bank transfer against an invoice from members of the LaTeX Project Team. Details on request."
+      },
+      {
+        "guid": "gh-sponsors-frank",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/FrankMittelbach",
+        "description": "GitHub Sponsors profile of Frank Mittelbach, LaTeX Project Team core developer."
+      },
+      {
+        "guid": "gh-sponsors-ulrike",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/u-fischer",
+        "description": "GitHub Sponsors profile of Ulrike Fischer, LaTeX Project Team core developer."
+      },
+      {
+        "guid": "gh-sponsors-david",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/DavidCarlisle",
+        "description": "GitHub Sponsors profile of David Carlisle, LaTeX Project Team core developer."
+      },
+      {
+        "guid": "gh-sponsors-joseph",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/JosephWright",
+        "description": "GitHub Sponsors profile of Joseph Wright, LaTeX Project Team core developer."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "core-maintenance",
+        "status": "active",
+        "name": "Core maintenance and releases",
+          "description": "One year of ongoing maintenance of LaTeX by the core team: regular kernel and core package releases, bug fixes, compatibility testing with TeX Live, MiKTeX and the major extension packages, user support, and keeping the accessibility code (tagging support, heading templates, the titlesec replacement, etc.) working as LaTeX and the PDF standards evolve. This covers maintenance only; new accessibility development is funded separately.",
+        "amount": 80000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "tug",
+          "invoice"
+        ]
+      },
+      {
+        "guid": "maintenance-partial",
+        "status": "active",
+        "name": "Partial maintenance support",
+        "description": "Part of the yearly maintenance work above, mainly releases, testing infrastructure and bug fixing.",
+        "amount": 40000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "tug",
+          "invoice"
+        ]
+      },
+      {
+        "guid": "any-amount",
+        "status": "active",
+        "name": "Support LaTeX development",
+        "description": "Any one-time contribution to LaTeX maintenance and development.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "tug",
+          "gh-sponsors-ulrike",
+          "gh-sponsors-frank",
+          "gh-sponsors-david",
+          "gh-sponsors-joseph"
+        ]
+      }
+    ]
+  }
+}
